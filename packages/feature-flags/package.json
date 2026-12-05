@@ -12,7 +12,7 @@
     "@repo/design-system": "workspace:*",
     "@t3-oss/env-nextjs": "^0.13.11",
     "@vercel/toolbar": "^0.2.7",
-    "flags": "^4.4.0",
+    "flags": "^4.6.1",
     "react": "^19.3.1",
     "zod": "^4.6.7"
   },
@@ -24,6 +24,6 @@
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
-    "next": "^16.4.5"
+    "next": "^16.5.0"
   }
 }
